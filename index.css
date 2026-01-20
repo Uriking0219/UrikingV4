@@ -189,3 +189,99 @@ footer {
     width: 100%;
     text-align: center;
 }
+/* ===== SAFE visual tweaks (no functional impact) ===== */
+body{
+  color: #ffffff !important;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
+}
+
+/* Make text readable on photo backgrounds */
+main, section, header, footer{
+  color: #ffffff !important;
+}
+
+h1, h2, h3, p, li, label, span{
+  color: #ffffff !important;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.45);
+}
+
+/* Links */
+a{
+  color: #ffd166 !important;
+}
+a:hover{
+  color: #ffffff !important;
+}
+
+/* Nav text stays white on the red bar */
+nav a{
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Inputs stay readable */
+input, select, textarea{
+  color: #111 !important;
+}
+footer{
+  position: static !important;
+}
+/* Make content readable on non-home pages */
+body:not(.home) main{
+  background: rgba(0,0,0,0.55);
+  border-radius: 16px;
+  padding: 18px;
+}
+
+/* Tables in Menu */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+th, td{
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  color: #fff !important;
+}
+th{
+  background: rgba(255,255,255,0.08);
+}
+/* ===== Menu table - readable colors ===== */
+table{
+  background: rgba(0,0,0,0.55) !important;
+  border: 1px solid rgba(255,255,255,0.18) !important;
+}
+
+th{
+  background: rgba(255,183,3,0.20) !important; /* header with a soft amber tint */
+  color: #ffffff !important;
+}
+
+td{
+  background: rgba(0,0,0,0.35) !important;
+  color: #ffffff !important;
+}
+
+/* zebra stripes for readability */
+tr:nth-child(even) td{
+  background: rgba(0,0,0,0.45) !important;
+}
+
+/* borders */
+th, td{
+  border-bottom: 1px solid rgba(255,255,255,0.12) !important;
+}
+/* ===== Order page: make the form readable ===== */
+#orderForm, form{
+  background: rgba(0,0,0,0.55) !important;
+  border: 1px solid rgba(255,255,255,0.14) !important;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+/* Order page text */
+#orderForm *, form *{
+  color: #fff;
+}
