@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - UriKing Pizza</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="common.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="assets/Uriking Pizza.webp" alt="Uri Pizza Logo" id="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="tracking.html">Tracking</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="contact-form">
+            <h2>Contact Us</h2>
+            <form action="ContactSubmit.php" method="POST" enctype="multipart/form-data">
+                <label for="contact-reason">Choose a Reason for Contact:</label>
+                <select id="contact-reason" name="contactReason" onchange="updateFormFields()">
+				<option value="init">--Please Select--</option>
+				<option value="issue">Order Issue</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="job">Job</option>
+                    <option value="other">Other</option>
+                </select>
+				<div id="contact_Inputs">
+				<label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone">
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email">
+<div id="IssueDiv">	  
+				<label for="order-date">Order Date:</label>
+                <input type="date" id="order-date" name="order-Date">
+				<label for="orderTime">Time of Order Reciving:</label>
+                <input type="time" id="orderTime" name="orderTime">
+</div>
+<div id="feedbackDiv">   
+  <label for="satisfaction">Satisfaction (0-100):</label>
+  <input type="range" id="satisfaction" name="satisfaction" min="0" max="100">
+  
+</div>
+<div id="JobDiv">
+                <label for="age">Your Age:</label>
+                <input type="number" id="age" name="age">
+                <label for="website">Your Website URL:</label>
+                <input type="url" id="website" name="website">	
+</div>
+
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"></textarea>
+
+                <!-- Extra input types (slides 91-100) -->
+                <label for="favColor">Favorite color:</label>
+                <input type="color" id="favColor" name="favColor" value="#ff4500">
+
+                <label for="secretCode">Secret code (password):</label>
+                <input type="password" id="secretCode" name="secretCode" placeholder="optional">
+
+                <fieldset style="border:1px solid #ccc;padding:10px;max-width:320px;">
+                    <legend>How should we reply?</legend>
+                    <label><input type="radio" name="replyMethod" value="email" checked> Email</label><br>
+                    <label><input type="radio" name="replyMethod" value="phone"> Phone</label>
+                </fieldset>
+
+                <label><input type="checkbox" name="subscribe" value="yes"> Subscribe to promotions</label>
+                <input type="hidden" name="fromPage" value="contact">
+
+                <label for="file-upload">Upload a File:</label>
+                <input type="file" id="file-upload" name="fileUpload">
+
+                <label for="pizza-preference">Pizza Preference:</label>
+                <input list="pizzas" id="pizza-preference" name="pizzaPreference">
+                <datalist id="pizzas">
+                    <option value="Margherita">
+                    <option value="Pepperoni">
+                    <option value="Vegetarian">
+                </datalist>
+                <button type="submit">Send Message</button>
+                <button type="reset">Reset Form</button>
+				</div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="social-media-links">
+            <a href="mailto:info@urikingpizza.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/urikingpizza" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/urikingpizza" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="tel:+1234567890"><i class="fas fa-phone"></i></a>
+        </div>
+    </footer>
+	 <script src="contact.js"></script>
+</body>
+</html>

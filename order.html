@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order - Uri Pizza</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="common.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order</a></li>
+				<li><a href="tracking.html">Tracking</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<form id="pizzaOrderForm" action="SubmitOrder.php" method="post">        
+        <section id="order">
+            <h2>Place Your Order</h2>
+			<button id="addPizza" type="button">Add Pizza</button>
+			<div id="pizzaOrders">
+			</div>
+	
+	<div id="customerInfo">
+    <h3>Customer Information</h3>
+    <label for="firstName">First Name:</label>
+    <input type="text" id="firstName" name="firstName" required>
+    <br>
+
+    <label for="lastName">Last Name:</label>
+    <input type="text" id="lastName" name="lastName" required>
+    <br>
+
+    <label for="phoneNumber">Phone Number:</label>
+    <input type="tel" id="phoneNumber" name="phoneNumber" required>
+    <br>
+
+    <h3>Delivery Address</h3>
+    <label for="city">City:</label>
+    <input type="text" id="city" name="city" required>
+    <br>
+
+    <label for="street">Street:</label>
+    <input type="text" id="street" name="street" required>
+    <br>
+
+    <label for="postCode">Post Code:</label>
+    <input type="text" id="postCode" name="postCode">
+    <br>
+
+    <label for="floor">Floor:</label>
+    <input type="text" id="floor" name="floor">
+    <br>
+
+    <label for="apartment">Apartment:</label>
+    <input type="text" id="apartment" name="apartment" required>
+    <br>
+
+    <label for="notes">Other Notes:</label>
+    <textarea id="notes" name="notes" rows="4"></textarea>
+    <br>
+	</div>
+	<!-- These hidden fields are filled by order.js and stored in MySQL -->
+    <input type="hidden" id="orderDetails" name="orderDetails" value="">
+    <input type="hidden" id="totalCost" name="totalCost" value="0">
+
+	<div id="totalOrderCost">Total Cost: $0.00
+<br>
+	</div>
+
+<input type="submit" value="Submit Order">
+</form>
+
+<footer>
+    <div class="social-media-links">
+        <a href="mailto:your-email@example.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://wa.me/yourphonenumber" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/yourusername" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/yourusername" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="tel:yourphonenumber"><i class="fas fa-phone"></i></a>
+    </div>
+</footer>
+    <script src="order.js"></script>
+	
+</body>
+</html>

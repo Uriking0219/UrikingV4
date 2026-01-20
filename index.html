@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UriKing Pizza</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="common.js" defer></script>
+</head>
+<body class="home">
+    <header>
+        <img src="assets/Uriking Pizza.webp" alt="Uri Pizza Logo" id="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order</a></li>
+				<li><a href="tracking.html">Tracking</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Output type #4: document.write (printed during page render) -->
+    <script>
+        document.write('<p style="text-align:center;margin:0;padding:8px;background:#fff5e6;">JS says: Welcome to UriKing Pizza!</p>');
+    </script>
+
+    <main>
+        <section id="pizza-benefits">
+        <h2>Discover the Benefits of Pizza</h2>
+        <p>Pizza isn't just delicious; it's also packed with nutritious ingredients that can benefit your health. Learn more about how the right toppings can contribute to your daily nutritional needs.</p>
+        <a href="https://www.maariv.co.il/lifestyle/The-Experts/Article-897226" target="_blank">Read more about the benefits of pizza here!</a>
+        <hr>
+        <h3>Pizza Jingle (Media requirement)</h3>
+        <audio controls>
+            <source src="assets/pizza-jingle.wav" type="audio/wav">
+            Your browser does not support the audio element.
+        </audio>
+
+        <h3>Quick Pizza Tip (JavaScript interaction)</h3>
+        <button id="tipBtn" type="button">Get a tip</button>
+        <p id="tipOutput"></p>
+        </section>
+    </main>
+    <footer>
+        <div class="social-media-links">
+            <a href="mailto:info@urikingpizza.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/urikingpizza" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/urikingpizza" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="tel:+1234567890"><i class="fas fa-phone"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
